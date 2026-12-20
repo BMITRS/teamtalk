@@ -1,8 +1,8 @@
 # TeamTalk
 
-- Name (icXXbXXX@technikum-wien.at)
-- Name (icXXbXXX@technikum-wien.at)
-- Name (icXXbXXX@technikum-wien.at)
+- Benjamin Micic (ic25b083@technikum-wien.at)
+- Luka Arezina (ic25b132@technikum-wien.at)
+- Jonathan Osagie (ic25b507@technikum-wien.at)
 
 Ein firmeninterner Messenger im Stil des MSN Messengers: Mitarbeiter:innen sehen, wer gerade online ist, und können mit einem Klick einen Chat starten. Die Nachrichten laufen über einen eigenen TCP-Server im Firmennetzwerk, ohne externe Dienste.
 
