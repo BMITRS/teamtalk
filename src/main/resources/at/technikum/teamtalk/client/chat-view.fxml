@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefWidth="700" prefHeight="450" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="at.technikum.teamtalk.client.ChatController">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+    <left>
+        <VBox spacing="5" prefWidth="200">
+            <padding>
+                <Insets right="10"/>
+            </padding>
+            <Label text="Online"/>
+            <ListView fx:id="list_users" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </left>
+    <center>
+        <TextArea fx:id="txt_chat" editable="false" wrapText="true"/>
+    </center>
+    <bottom>
+        <HBox spacing="10">
+            <padding>
+                <Insets top="10"/>
+            </padding>
+            <TextField fx:id="txt_message" promptText="Nachricht" HBox.hgrow="ALWAYS" onAction="#onSend"/>
+            <Button text="Senden" onAction="#onSend"/>
+        </HBox>
+    </bottom>
+</BorderPane>
