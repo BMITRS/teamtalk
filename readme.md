@@ -9,12 +9,12 @@ Ein firmeninterner Messenger im Stil des MSN Messengers: Mitarbeiter:innen sehen
 ## Meilensteine
 
 ### Must have (Genügend)
-- [ ] Login und Online-Liste: Anmeldung mit Namen am Chat-Server, Liste aller Personen, die online sind, aktualisiert sich automatisch
+- [x] Login und Online-Liste: Anmeldung mit Namen am Chat-Server, Liste aller Personen, die online sind, aktualisiert sich automatisch
 - [ ] Privater Chat in Echtzeit: Person aus der Online-Liste auswählen und chatten, Empfang im Hintergrund-Thread
 - [ ] Chatverlauf speichern und laden: Verläufe werden lokal gespeichert und nach dem Login geladen, verständliche Fehlermeldungen
 
 ### Should have (Befriedigend)
-- [ ] Status (Online, Abwesend, Beschäftigt) neben dem Namen in der Online-Liste
+- [x] Status (Online, Abwesend, Beschäftigt) neben dem Namen in der Online-Liste
 - [ ] Zähler für ungelesene Nachrichten in der Online-Liste
 - [ ] Zeitstempel bei jeder Nachricht und Suche im Chatverlauf
 
