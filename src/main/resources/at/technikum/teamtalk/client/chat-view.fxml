@@ -9,6 +9,17 @@
     <padding>
         <Insets top="10" right="10" bottom="10" left="10"/>
     </padding>
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <padding>
+                <Insets bottom="10"/>
+            </padding>
+            <Label fx:id="lbl_user" text="Nicht verbunden"/>
+            <Pane HBox.hgrow="ALWAYS"/>
+            <Label text="Status:"/>
+            <ComboBox fx:id="cmb_status" onAction="#onStatusChanged"/>
+        </HBox>
+    </top>
     <left>
         <VBox spacing="5" prefWidth="200">
             <padding>
