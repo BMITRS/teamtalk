@@ -1,16 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.geometry.Insets?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
 
-<BorderPane prefWidth="700" prefHeight="450" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+<BorderPane prefWidth="800" prefHeight="500"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
             fx:controller="at.technikum.teamtalk.client.ChatController">
     <padding>
         <Insets top="10" right="10" bottom="10" left="10"/>
     </padding>
+
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <padding>
+                <Insets bottom="10"/>
+            </padding>
+            <Label text="Name:"/>
+            <TextField fx:id="txt_name" promptText="Ihr Name" prefWidth="220" onAction="#onConnect" HBox.hgrow="NEVER"/>
+            <Button fx:id="btn_connect" text="Verbinden" onAction="#onConnect"/>
+        </HBox>
+    </top>
+
     <left>
-        <VBox spacing="5" prefWidth="200">
+        <VBox spacing="5" prefWidth="220">
             <padding>
                 <Insets right="10"/>
             </padding>
@@ -18,16 +38,23 @@
             <ListView fx:id="list_users" VBox.vgrow="ALWAYS"/>
         </VBox>
     </left>
+
     <center>
-        <TextArea fx:id="txt_chat" editable="false" wrapText="true"/>
+        <VBox fx:id="chat_area" spacing="10">
+            <Label fx:id="lbl_partner" text="Kein Chatpartner ausgewählt" style="-fx-font-weight: bold;"/>
+            <TextArea fx:id="txt_chat" editable="false" wrapText="true" VBox.vgrow="ALWAYS"/>
+            <HBox spacing="10">
+                <TextField fx:id="txt_message" promptText="Nachricht" HBox.hgrow="ALWAYS" onAction="#onSend"/>
+                <Button fx:id="btn_send" text="Senden" onAction="#onSend"/>
+            </HBox>
+        </VBox>
     </center>
+
     <bottom>
-        <HBox spacing="10">
-            <padding>
+        <Label fx:id="lbl_status" text="Nicht verbunden">
+            <BorderPane.margin>
                 <Insets top="10"/>
-            </padding>
-            <TextField fx:id="txt_message" promptText="Nachricht" HBox.hgrow="ALWAYS" onAction="#onSend"/>
-            <Button text="Senden" onAction="#onSend"/>
-        </HBox>
+            </BorderPane.margin>
+        </Label>
     </bottom>
 </BorderPane>

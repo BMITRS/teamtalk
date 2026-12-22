@@ -13,6 +13,8 @@ public class ClientApplication extends Application {
         FXMLLoader loader = new FXMLLoader(ClientApplication.class.getResource("chat-view.fxml"));
         stage.setTitle("TeamTalk");
         stage.setScene(new Scene(loader.load()));
+        ChatController controller = loader.getController();
+        stage.setOnCloseRequest(event -> controller.close());
         stage.show();
     }
 
